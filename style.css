@@ -1,0 +1,76 @@
+/*Estilização geral*/
+body{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    color: #333;
+}
+/*Comtainer Tabela*/
+.table-container{
+    width: 100%;
+    max-width: 1000px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+/*Titulo*/
+.table-header{
+    background-color: rgb(89, 33, 136);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+/*Estilo da Tabela*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+th, td{
+    padding: 15px 20px;
+    border-bottom: 1px solid black;
+}
+thead th{
+/*Cabeçalho da tabela*/ 
+    background-color: rgb(46, 10, 97);
+    color: #9308dd;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+
+}
+
+/*Linha Zebrada*/
+tbody tr:nth-child(even){
+    background-color: #7f74b6;
+}
+tbody tr:hover {
+    background-color: #37005490;
+    transition: 0.3s;
+}
+/*Barra de status*/
+.status { 
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.status.Disponivel{
+    background-color: #fff;
+    color:rgb(6, 243, 50)
+}
+.status.indisponivel{
+    background-color: #fff;
+    color: #eb0638;
+}
+
+.status.Poucos-exemplares{
+    background-color: #fff;
+    color: #a6ee0b;
+}
+
+.price{
+    font-weight: 600;
+    color: #9308dd;
+}
